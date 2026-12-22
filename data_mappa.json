@@ -14,7 +14,7 @@
         },
         {
             "zona": "7",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "8",
@@ -28,7 +28,7 @@
         },
         {
             "zona": "2",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         }
     ],
     "basilicata": [
@@ -38,7 +38,7 @@
         },
         {
             "zona": "A2",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "B",
@@ -46,11 +46,11 @@
         },
         {
             "zona": "C",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "D",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "E1",
@@ -62,8 +62,8 @@
         }
     ],
     "metadata": {
-        "timestamp": 1797847803363901725,
-        "last_update": "21/12/2026 10:10:03",
-        "file_source": "20261220_1428_tomorrow.json"
+        "timestamp": 1797934209378537311,
+        "last_update": "22/12/2026 10:10:09",
+        "file_source": "20261221_1431_tomorrow.json"
     }
 }
