@@ -6,11 +6,11 @@
         },
         {
             "zona": "5",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "6",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "7",
@@ -18,13 +18,13 @@
         },
         {
             "zona": "8",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         }
     ],
     "calabria": [
         {
             "zona": "1",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "2",
@@ -62,8 +62,8 @@
         }
     ],
     "metadata": {
-        "timestamp": 1797934209378537311,
-        "last_update": "22/12/2026 10:10:09",
-        "file_source": "20261221_1431_tomorrow.json"
+        "timestamp": 1798020587886488450,
+        "last_update": "23/12/2026 10:09:47",
+        "file_source": "20261222_1422_tomorrow.json"
     }
 }

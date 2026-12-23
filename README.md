@@ -1,21 +1,21 @@
 # 🌩️ Monitoraggio Sud Italia
 
-**Ultimo Aggiornamento:** 22/12/2026 10:10
-**File Analizzato:** `20261221_1431_tomorrow.json`
+**Ultimo Aggiornamento:** 23/12/2026 10:09
+**File Analizzato:** `20261222_1422_tomorrow.json`
 
 ### 📍 CAMPANIA (Salerno)
 | Stato | Zona | Allerta |
 |---|---|---|
 | 🟡 | **3** | GIALLA |
-| 🟡 | **5** | GIALLA |
-| 🟡 | **6** | GIALLA |
+| 🟢 | **5** | VERDE |
+| 🟢 | **6** | VERDE |
 | 🟢 | **7** | VERDE |
-| 🟡 | **8** | GIALLA |
+| 🟢 | **8** | VERDE |
 
 ### 📍 CALABRIA (Cosenza)
 | Stato | Zona | Allerta |
 |---|---|---|
-| 🟡 | **1** | GIALLA |
+| 🟢 | **1** | VERDE |
 | 🟢 | **2** | VERDE |
 
 ### 📍 BASILICATA
