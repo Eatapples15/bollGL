@@ -2,7 +2,7 @@
     "campania": [
         {
             "zona": "3",
-            "crit": "GIALLA"
+            "crit": "VERDE"
         },
         {
             "zona": "5",
@@ -62,8 +62,8 @@
         }
     ],
     "metadata": {
-        "timestamp": 1798020587886488450,
-        "last_update": "23/12/2026 10:09:47",
-        "file_source": "20261222_1422_tomorrow.json"
+        "timestamp": 1798106989299266022,
+        "last_update": "24/12/2026 10:09:49",
+        "file_source": "20261223_1451_tomorrow.json"
     }
 }
