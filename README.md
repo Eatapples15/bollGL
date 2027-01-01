@@ -1,7 +1,7 @@
 # 🌩️ Monitoraggio Sud Italia
 
-**Ultimo Aggiornamento:** 31/12/2026 10:09
-**File Analizzato:** `20261230_1413_tomorrow.json`
+**Ultimo Aggiornamento:** 01/01/2027 10:09
+**File Analizzato:** `20261231_1410_tomorrow.json`
 
 ### 📍 CAMPANIA (Salerno)
 | Stato | Zona | Allerta |
